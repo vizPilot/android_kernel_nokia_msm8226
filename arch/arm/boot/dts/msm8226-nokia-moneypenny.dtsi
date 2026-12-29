@@ -1,0 +1,24 @@
+/*
+ * Nokia Lumia 630 (dempsey): MSM8926, PM8941 + PM8841.
+ *
+ * Copyright (c) 2027, viZPilot.
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License version 2 and
+ * only version 2 as published by the Free Software Foundation.
+ */
+
+/dts-v1/;
+
+/include/ "../msm8226.dtsi"
+
+/ {
+	  model = "Nokia Lumia 630";
+	  compatible = "nokia,moneypenny", "qcom,msm8926";
+	  /*
+	   * Appended as the only DTB of zImage-dtb: lk1st selects a single
+	   * appended DTB even when the ids below do not match the board.
+	   * Values to confirm from the lk1st log of a real 640.
+	   */
+	  qcom,msm-id = <158 0 0x20002>;
+};
