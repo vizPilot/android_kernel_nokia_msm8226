@@ -125,6 +125,8 @@ else # not CONFIG_MACH_LGE
 	dtb-$(CONFIG_ARCH_MSM8226)	+= msm8926-qrd-skug-pvt.dtb
 	dtb-$(CONFIG_ARCH_MSM8226)	+= msm8226-v1-qrd-skuf.dtb
 	dtb-$(CONFIG_ARCH_MSM8226)	+= msm8226-v2-qrd-skuf.dtb
+	dtb-$(CONFIG_ARCH_MSM8226)	+= msm8226-nokia-moneypenny.dtb
+	dtb-$(CONFIG_ARCH_MSM8226)	+= msm8926-nokia-dempsey.dtb
 	dtb-$(CONFIG_ARCH_MSM8226)	+= apq8026-v1-xpm.dtb
 	dtb-$(CONFIG_ARCH_MSM8226)	+= apq8026-v1-cdp.dtb
 	dtb-$(CONFIG_ARCH_MSM8226)	+= apq8026-v1-mtp.dtb
